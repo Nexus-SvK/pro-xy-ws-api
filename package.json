@@ -1,18 +1,28 @@
 {
   "name": "pro-xy-ws-api",
-  "version": "0.1.11",
+  "version": "1.0.0",
   "description": "Plugin for pro-xy, that allows to integrate with pro-xy through web sockets.",
   "main": "lib/proxyWsApi.js",
+  "files": [
+    "lib"
+  ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "license": "ISC",
-  "bin": {},
-  "repository": "https://github.com/adros/pro-xy-ws-api.git",
+  "repository": "https://github.com/Nexus-SvK/pro-xy-ws-api.git",
   "author": "adros1@gmail.com",
+  "contributors": [
+    "Matej Kapral"
+  ],
   "dependencies": {
-    "log4js": "^0.6.38",
-    "meld": "^1.3.2",
-    "socket.io": "^1.5.1"
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.1",
+    "socket.io-client-v2": "npm:socket.io-client@^2.5.0"
   }
 }
